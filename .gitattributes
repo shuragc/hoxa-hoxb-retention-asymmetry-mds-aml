@@ -1,11 +1,6 @@
-# Keep the Zenodo software archive fast and lightweight (~0.5 MB) by archiving all
-# reproducible scripts, publication tables, and core statistical summary results,
-# while full 300-DPI figures and >1 MB intermediate merged matrices remain browsable
-# in the linked GitHub repository.
+# Keep the Zenodo software release archive compact (~220 KB) so it contains all
+# 48 reproducible analysis scripts, publication Tables 1-3, LICENSE, README, and
+# metadata, while full 300-DPI figures and processed summary CSVs remain browsable
+# in the linked GitHub repository (isSupplementTo).
 figures/*.png export-ignore
-results/beataml2_initdx_enriched.csv export-ignore
-results/beataml2_processed_initdx.csv export-ignore
-results/beataml2_processed_unique.csv export-ignore
-results/beataml2_unique_enriched.csv export-ignore
-results/phaseA_beataml2_with_key_drugs.csv export-ignore
-results/phaseA_gse116256_du_hox_all_genes.csv export-ignore
+results/*.csv export-ignore
