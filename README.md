@@ -1,7 +1,7 @@
 # HOXA/HOXB Retention and Asymmetry in MDS and AML
 
 <!-- ZENODO-DOI-BADGE:START -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25328219.svg)](https://doi.org/10.5281/zenodo.25328219)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25328463.svg)](https://doi.org/10.5281/zenodo.25328463)
 <!-- ZENODO-DOI-BADGE:END -->
 
 Reproducible multi-omics, single-cell, DNA methylation, and transatlantic pharmacogenomics analysis code and processed summary tables accompanying the manuscript:
