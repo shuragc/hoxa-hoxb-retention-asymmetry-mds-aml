@@ -1,0 +1,33 @@
+{
+  "title": "Differentiation-uncoupled HOXA/HOXB retention and epigenetic locus asymmetry in MDS and AML: multi-omics and single-cell analysis code",
+  "description": "Reproducible Python analysis scripts, processed multi-omics summary tables, and publication figures integrating 19 international MDS and AML bulk transcriptomic, single-cell RNA-seq (159,751 cells), Illumina 450K DNA methylation, and transatlantic ex vivo pharmacogenomic cohorts (BeatAML 2.0, FIMM 515-drug AML, Finland real-world VEN+HMA, TCGA-LAML, GSE58831, GSE116256, GSE180298, and GSE205490).",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Guo, Chao",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital",
+      "orcid": "0000-0003-3729-4594"
+    },
+    {
+      "name": "Gao, Ya-yue",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Li, Zhen-ling",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    }
+  ],
+  "keywords": [
+    "HOXA",
+    "HOXB",
+    "myelodysplastic syndromes",
+    "acute myeloid leukemia",
+    "single-cell RNA-seq",
+    "venetoclax resistance",
+    "azacitidine",
+    "SAMHD1",
+    "DNA methylation",
+    "pharmacogenomics"
+  ]
+}

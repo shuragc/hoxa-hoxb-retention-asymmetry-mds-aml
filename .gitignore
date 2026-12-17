@@ -1,0 +1,28 @@
+# Local Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & OneDrive metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+*.tmp
+*.part
+
+# Credentials (never commit)
+.env
+.zenodo-pub.json
+
+# Large third-party public raw datasets (downloadable from GEO/TCGA/BeatAML/FIMM/Zenodo via accessions in README.md)
+data/
+candidate_inspection.json
+dataset_discovery.json
+
+# Unpublished manuscript drafts, private cover letters, and internal review notes
+submission_haematologica/
+manuscript/
+reports/
